@@ -1,5 +1,5 @@
 import FresherResume from './FresherResume';
-import MinimalATS from './MinimalAts';
+import MinimalAts from './MinimalATS';
 import SoftwareDeveloper from './SoftwareDeveloper';
 import ModernProfessional from './ModernProfessional';
 import ExperiencedPro from './ExperiencedPro';
@@ -12,7 +12,7 @@ export default function ResumeRenderer({ resume }) {
 
   switch (resume.template) {
     case 'minimal-ats':
-      return <MinimalATS resume={resume} accentColor={accentColor} fontFamily={fontFamily} />;
+      return <MinimalAts resume={resume} accentColor={accentColor} fontFamily={fontFamily} />;
     case 'developer':
       return <SoftwareDeveloper resume={resume} accentColor={accentColor} fontFamily={fontFamily} />;
     case 'modern':
